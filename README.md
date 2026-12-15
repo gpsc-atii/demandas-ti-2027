@@ -12,7 +12,7 @@ prioridades declaradas;
 filtros por órgão, categoria, quantidade e prioridade;
 acesso ao formulário da pesquisa por QR Code.
 Acessar a apresentação
-https://galdinoneto1.github.io/demandas-ti-2027/
+https://gpsc-pe.github.io/demandas-ti-2027/
 
 Navegação
 A apresentação pode ser acessada pelo computador ou celular. Utilize os botões Anterior e Próximo para navegar entre as seções.
